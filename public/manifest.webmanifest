@@ -1,0 +1,19 @@
+{
+  "name": "FishWindow Live",
+  "short_name": "FishWindow",
+  "description": "Private fishing forecast prototype with live weather, tides, streamflow, bite windows, and fishing spot recommendations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06283D",
+  "theme_color": "#06283D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
